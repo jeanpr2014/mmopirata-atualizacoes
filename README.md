@@ -1,9 +1,9 @@
 # Tempestade Pirata
 
-**[Baixar o jogo (Windows)](https://github.com/jeanpr2014/mmopirata-atualizacoes/releases/latest/download/Tempestade-Pirata.zip)**
+**[Baixar o jogo (Windows)](https://github.com/jeanpr2014/mmopirata-atualizacoes/releases/latest/download/Instalar-Tempestade-Pirata.exe)**
 
-1. Baixe o `.zip` e extraia a pasta inteira para a Área de Trabalho ou Documentos.
-2. Abra `MMOPirata.exe`. Se o Windows disser que não conhece o programa: "Mais informações" e "Executar assim mesmo".
-3. Para jogar com os outros, clique em "Jogar online" no menu e use o endereço e a senha de convite que o dono do servidor passou. O resto está em `COMO JOGAR ONLINE.txt`, dentro da pasta.
+1. Baixe e dê dois cliques em `Instalar-Tempestade-Pirata.exe`. Ele instala sozinho e põe o ícone do jogo na Área de Trabalho.
+2. Se o Windows disser que não conhece o programa: "Mais informações" e "Executar assim mesmo".
+3. O jogo abre na tela de entrar. Na primeira vez, clique em "Criar conta", escolha nome e senha e confirme com o seu Discord. Prefere sem instalador? [Pacote .zip](https://github.com/jeanpr2014/mmopirata-atualizacoes/releases/latest/download/Tempestade-Pirata.zip): extraia tudo e abra `MMOPirata.exe`.
 
 Só é preciso baixar uma vez: quando sai versão nova, o próprio jogo avisa e se atualiza.
